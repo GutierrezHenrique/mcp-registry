@@ -1,0 +1,23 @@
+{
+  "servers": [
+    {
+      "name": "mcp-search",
+      "description": "claude-mem — persistent cross-session memory and observation search MCP server (mcp-search).",
+      "version": "13.5.6",
+      "packages": [
+        {
+          "registryType": "npm",
+          "registryBaseUrl": "https://registry.npmjs.org",
+          "identifier": "claude-mem",
+          "version": "13.5.6",
+          "transport": {
+            "type": "stdio"
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "count": 1
+  }
+}
